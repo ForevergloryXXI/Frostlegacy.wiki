@@ -17,7 +17,7 @@
 * Change EnablePlayerSettings = 0 to = 1 save it, and you are done 🤙 
 
 
-`For more information about the module here: https://github.com/ZhengPeiRu21/mod-challenge-modes/blob/master/README.md `
+* `For more information about the module here: https://github.com/ZhengPeiRu21/mod-challenge-modes/blob/master/README.md `
 
 
 
