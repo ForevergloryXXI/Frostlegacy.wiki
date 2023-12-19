@@ -4,19 +4,19 @@
 
 * Go to your Source ⇒ module folder 
 
-* Drag out the folder name AzerothCore Challenge Modes from zip arhive
+* Drag out the folder name AzerothCore Challenge Modes from zip archive
 
 * Compile your source after the compilation is finish, copy and paste the:
 
 - Challenge_modes.conf.dist drag paste him on desktop rename it to "challenge_modes.conf"
 
-- Put it back to your Bin => modules folder 
+- Put it back to your Bin ⇒ modules folder 
 
 * Open worldserver.conf use CTRL+F copy and paste this "EnablePlayerSettings" in search tab
 
 * Change EnablePlayerSettings = 0 to = 1 save it and you ar done 🤙 
 
-* I strongly recommend to check the informations from this module to : https://github.com/ZhengPeiRu21/mod-challenge-modes/blob/master/README.md
+`For more information about the module here: https://github.com/ZhengPeiRu21/mod-challenge-modes/blob/master/README.md `
 
 
 
