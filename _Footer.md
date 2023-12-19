@@ -1,1 +1,1 @@
-test
+I strongly recommend to check the informations from this module to : https://github.com/ZhengPeiRu21/mod-challenge-modes/blob/master/README.md
